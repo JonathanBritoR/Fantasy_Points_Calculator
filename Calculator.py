@@ -125,7 +125,7 @@ class PointsCalculatorApp:
                     breakdown.append(f"{stat}: {value} × {mult} = {result}")
                     total += result
 
-            self.result_label.config(text=f"Total: {total}")
+            self.result_label.config(text=f"Total Fantasy Points: {total}")
 
             if breakdown:
                 self.breakdown_label.config(text="\n".join(breakdown))
